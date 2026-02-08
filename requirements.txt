@@ -1,0 +1,6 @@
+# Часть 1: проверка email-доменов
+dnspython>=3.0.0
+
+# Часть 2: отправка в Telegram
+requests>=2.28.0
+python-dotenv>=1.0.0  # опционально: загрузка TELEGRAM_BOT_TOKEN и TELEGRAM_CHAT_ID из .env
